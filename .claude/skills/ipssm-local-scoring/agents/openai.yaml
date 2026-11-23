@@ -1,0 +1,4 @@
+interface:
+  display_name: "IPSS-M Local Scoring"
+  short_description: "Review IPSS-M mappings and score locally with R"
+  default_prompt: "Use $ipssm-local-scoring to review the workbook and run local IPSS-M scoring after resolving mapping issues."
